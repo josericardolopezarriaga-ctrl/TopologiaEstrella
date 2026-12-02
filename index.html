@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Captación pluvial y topología de estrella</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+<header class="hero">
+  <div class="drops" id="drops" aria-hidden="true"></div>
+  <div class="w">
+    <h1>Captación pluvial y topología de estrella</h1>
+    <p>Dos proyectos en una página: cómo aprovechar el agua de lluvia y cómo conectar equipos con un switch central.</p>
+    <p><a class="btn" href="#agua">Parte 1: el agua</a> <a class="btn alt" href="#estrella">Parte 2: topología de estrella</a></p>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 Q150 0 300 35 T600 35 T900 35 T1200 30 V70 H0Z" style="fill:var(--bg)"/></svg>
+</header>
+
+<nav aria-label="Secciones"><div class="w">
+  <a href="#agua">💧 Agua</a><a href="#que">Qué es</a><a href="#como">Cómo funciona</a><a href="#componentes">Componentes</a><a href="#simulador">Simulador</a><a href="#fallas">Fallas</a><a href="#ahorro">Ahorro</a><span class="sep"></span>
+  <a href="#estrella">⭐ Estrella</a><a href="#est-equipos">Equipos</a><a href="#est-como">Cómo funciona</a><a href="#est-componentes">Componentes</a><a href="#est-ventajas">Ventajas</a><a href="#est-falla">Fallas</a>
+</div></nav>
+
+<section class="band" id="agua"><div class="w"><h2>Parte 1: el agua</h2><p>Cómo recoger, guardar y aprovechar la lluvia.</p></div></section>
+
+<section id="que"><div class="w split">
+  <div>
+    <h2>¿Qué es la captación pluvial?</h2>
+    <p>Es un sistema que recolecta y almacena el agua de lluvia para usarla después. Casi siempre se capta desde los techos: unas canaletas y tuberías llevan el agua hasta una cisterna o un tinaco.</p>
+    <p>Puede instalarse en casas, escuelas y edificios con materiales sencillos.</p>
+  </div>
+  <svg viewBox="0 0 400 300" style="width:100%;max-width:460px" role="img" aria-label="Casa con canaleta y cisterna que recogen la lluvia">
+<g style="fill:var(--line)"><ellipse cx="140" cy="38" rx="60" ry="24"/><ellipse cx="195" cy="30" rx="50" ry="26"/><ellipse cx="100" cy="46" rx="40" ry="18"/></g>
+<path d="M80 80v14M120 88v14M160 80v14M205 90v14M245 82v14" style="stroke:var(--rain);stroke-width:3;stroke-linecap:round"/>
+<rect x="60" y="190" width="160" height="90" style="fill:var(--surf);stroke:var(--ink);stroke-width:3"/>
+<rect x="115" y="225" width="50" height="55" style="fill:var(--line)"/>
+<polygon points="45,192 140,120 235,192" style="fill:var(--deep);stroke:var(--rain);stroke-width:3"/>
+<path d="M236 192h22v52M258 244h22" style="fill:none;stroke:var(--rain);stroke-width:6;stroke-linecap:round"/>
+<rect x="280" y="215" width="100" height="65" rx="10" style="fill:var(--rain);fill-opacity:.3;stroke:var(--rain);stroke-width:3"/>
+<rect x="284" y="250" width="92" height="26" rx="6" style="fill:var(--rain);fill-opacity:.7"/>
+<text x="330" y="238" text-anchor="middle" style="fill:var(--ink);font:700 14px Figtree,sans-serif">Cisterna</text></svg>
+</div></section>
+
+<section id="como" class="alt-bg"><div class="w">
+  <h2>¿Cómo funciona?</h2>
+  <ol class="steps">
+    <li><b>Captación</b>El agua cae sobre los techos.</li>
+    <li><b>Conducción</b>Las canaletas la llevan por tuberías.</li>
+    <li><b>Filtración</b>Se eliminan hojas, basura y tierra.</li>
+    <li><b>Almacenamiento</b>Se guarda en un tanque o cisterna.</li>
+    <li><b>Aprovechamiento</b>Se usa en distintas actividades.</li>
+  </ol>
+  
+</div></section>
+
+
+
+<section id="componentes" class="alt-bg"><div class="w">
+  <h2>Componentes y su función</h2>
+  <div class="comp">
+    <div class="card"><small>Captación</small><h3>Canaletas (PVC o metal)</h3><p>Recogen el agua que escurre del borde del techo y la dirigen hacia la bajante.</p></div>
+    <div class="card"><small>Conducción</small><h3>Tuberías de PVC</h3><p>Transportan el agua desde las canaletas hasta el filtro y la cisterna.</p></div>
+    <div class="card"><small>Conducción</small><h3>Codos y conexiones</h3><p>Unen y cambian la dirección de los tubos para adaptarse a la construcción.</p></div>
+    <div class="card"><small>Filtración</small><h3>Malla</h3><p>Detiene hojas, ramas y basura gruesa antes de que entren al sistema.</p></div>
+    <div class="card"><small>Filtración</small><h3>Filtros de agua</h3><p>Retienen partículas más finas para que el agua llegue más limpia.</p></div>
+    <div class="card"><small>Filtración</small><h3>Arena y grava</h3><p>Capas que atrapan tierra y sedimentos mientras el agua pasa lentamente.</p></div>
+    <div class="card"><small>Almacenamiento</small><h3>Tinaco o cisterna</h3><p>Guarda el agua. Sus capacidades comunes van de 600 a más de 20,000 litros.</p></div>
+    <div class="card"><small>Control</small><h3>Llave de paso</h3><p>Abre o corta el flujo para dar mantenimiento o aislar una falla.</p></div>
+    <div class="card"><small>Sellado</small><h3>Sellador</h3><p>Cierra uniones y evita fugas en tuberías y conexiones.</p></div>
+    <div class="card"><small>Opcional</small><h3>Bomba de agua</h3><p>Da presión para llevar el agua a tinacos elevados, mangueras o sanitarios.</p></div>
+  </div>
+  
+</div></section>
+
+<section id="simulador"><div class="w">
+  <h2>¿Cuánta agua puedo captar?</h2>
+  <p>Mueve los controles. Ejemplo: un techo de 50 m² con 20 mm de lluvia recoge unos 1,000 litros antes de pérdidas.</p>
+  <div class="sim">
+    <label for="area">Área del techo: <b id="areaV">50</b> m²</label>
+    <input id="area" type="range" min="10" max="300" value="50">
+    <label for="mm">Lluvia: <b id="mmV">20</b> mm</label>
+    <input id="mm" type="range" min="1" max="100" value="20">
+    <label for="cap">Cisterna: <b id="capV">1,100</b> litros</label>
+    <input id="cap" type="range" min="0" max="5" value="1" aria-describedby="capH">
+    <p id="capH" style="color:var(--mut);margin:.2rem 0 1rem">600 · 1,100 · 2,500 · 5,000 · 10,000 · 20,000</p>
+    <div class="big" id="litros">1,000 L</div>
+    <div>de agua teórica · aprovechable con pérdidas (≈85 %): <b id="util">850 L</b></div>
+    <div class="tank" role="img" aria-label="Nivel de la cisterna"><i id="nivel"></i></div>
+    <div id="simMsg"></div>
+  </div>
+</div></section>
+
+<section id="fallas" class="alt-bg"><div class="w">
+  <h2>Así se ve con una falla</h2>
+  <p>Activa una o varias fallas y ejecuta la prueba. El programa calcula cuánta agua se pierde y qué parte del sistema se afecta, con una lluvia de 50 m² × 20 mm.</p>
+  <div class="sim">
+    <div class="flow" id="flow">
+      <div class="node" data-n="techo">Techo</div>
+      <div class="node" data-n="canaleta">Canaletas</div>
+      <div class="node" data-n="tuberia">Tuberías</div>
+      <div class="node" data-n="filtro">Filtro</div>
+      <div class="node" data-n="cisterna">Cisterna</div>
+      <div class="node" data-n="rebosadero">Rebosadero</div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Fallas a simular">
+      <button data-f="canaleta" aria-pressed="false">Canaleta tapada</button>
+      <button data-f="fuga" aria-pressed="false">Fuga en tubería</button>
+      <button data-f="filtro" aria-pressed="false">Filtro saturado</button>
+      <button data-f="tapa" aria-pressed="false">Cisterna destapada</button>
+      <button data-f="rebose" aria-pressed="false">Sin rebosadero</button>
+    </div>
+    <p><button class="btn" id="run">Ejecutar prueba</button> <button class="btn alt" id="all" style="color:var(--ink)">Probar todos los escenarios</button></p>
+    <div class="big" id="res" style="font-size:2rem">Sin ejecutar</div>
+    <div class="log" id="log" role="status" aria-live="polite">Elige fallas y pulsa “Ejecutar prueba”.</div>
+    <div class="tablew" id="tbl" style="margin-top:1rem"></div>
+  </div>
+  
+</div></section>
+
+<section id="ahorro"><div class="w">
+  <h2>Importancia y usos</h2>
+  <div class="grid">
+    <div class="card"><h3>Por qué importa</h3><p>Ahorra agua potable, reduce el desperdicio, baja la carga al drenaje, deja una reserva para sequías, cuida el ambiente y reduce el gasto en agua.</p></div>
+    <div class="card"><h3>Para qué sirve</h3><p>Regar plantas y jardines, lavar patios y pisos, limpiar exteriores y descargar sanitarios.</p></div>
+    <div class="card" style="border-color:var(--warn)"><h3>Importante</h3><p>No se debe beber directamente. Necesita tratamiento y desinfección adecuados para ser potable.</p></div>
+  </div>
+  <h2 style="margin-top:3rem">Otras formas de no gastar agua</h2>
+  <div class="grid">
+    <div class="card"><h3>Reparar fugas</h3><p>Una llave que gotea puede perder cientos de litros al mes.</p></div>
+    <div class="card"><h3>Regadera corta</h3><p>Bajar a 5 minutos y cerrar la llave al enjabonarte ahorra mucho.</p></div>
+    <div class="card"><h3>Sanitarios ahorradores</h3><p>Usa descargas duales o reutiliza agua de lluvia en el WC.</p></div>
+    <div class="card"><h3>Riego eficiente</h3><p>Riega de noche o temprano, y usa goteo en vez de manguera.</p></div>
+    <div class="card"><h3>Reúso de aguas grises</h3><p>El agua del lavabo o la regadera puede regar plantas.</p></div>
+    <div class="card"><h3>Aireadores en llaves</h3><p>Mezclan aire con agua y reducen el flujo sin perder comodidad.</p></div>
+  </div>
+  <h2 style="margin-top:3rem">Mantenimiento</h2>
+  <ul><li>Limpiar las canaletas.</li><li>Revisar las tuberías.</li><li>Lavar los filtros.</li><li>Mantener tapada la cisterna.</li><li>Evitar la acumulación de basura.</li></ul>
+</div></section>
+
+<section id="conclusion-agua" class="alt-bg"><div class="w">
+  <h2>Conclusión: el agua</h2>
+  <p>La captación pluvial permite aprovechar el agua de lluvia mediante sistemas de recolección y almacenamiento. Ayuda a ahorrar agua potable, disminuir el desperdicio y cuidar el medio ambiente. Con materiales sencillos puede instalarse en casas, escuelas y edificios.</p>
+</div></section>
+
+
+
+
+<div class="net-part">
+<section class="band" id="estrella"><div class="w"><h2>Parte 2: topología de estrella</h2><p>Todos los equipos se conectan a un switch central. Así funciona y así se comporta cuando algo falla.</p></div></section>
+
+<section id="est-que"><div class="w split">
+  <div>
+    <h2>¿Qué es la topología de estrella?</h2>
+    <p>Es una forma de armar una red donde cada equipo tiene su propio cable hacia un dispositivo central: el <b>switch</b>. El switch recibe los mensajes y los envía solo al equipo al que van dirigidos.</p>
+    <p>En nuestra maqueta conectamos tres laptops, un servidor y una impresora a un switch central. Si un nodo falla, los demás siguen funcionando, y los LEDs encendidos indican que la conexión está activa.</p>
+  </div>
+  <figure class="slot" data-n="maqueta"><img data-name="maqueta" alt="Maqueta funcional de la topología de estrella" width="800" height="600"><figcaption>Nuestra maqueta funcional</figcaption></figure>
+</div></section>
+
+<section id="est-equipos" class="alt-bg"><div class="w">
+  <h2>Los equipos de la maqueta</h2>
+  <div class="devs">
+    <article class="card"><figure class="slot" data-n="pc1Bus"><img data-name="pc1Bus" alt="PC 1, laptop" width="800" height="600"></figure><h3>PC 1 · laptop</h3><p>Equipo de usuario. Envía y recibe datos por su cable al switch, consulta archivos del servidor y manda a imprimir.</p></article>
+    <article class="card"><figure class="slot" data-n="pc2bus"><img data-name="pc2bus" alt="PC 2, laptop" width="800" height="600"></figure><h3>PC 2 · laptop</h3><p>Equipo de usuario con su propio cable. Si se desconecta, el resto de la red sigue funcionando.</p></article>
+    <article class="card"><figure class="slot" data-n="pc3Bus"><img data-name="pc3Bus" alt="PC 3, laptop" width="800" height="600"></figure><h3>PC 3 · laptop</h3><p>Equipo de usuario. Se comunica con los demás a través del switch, sin pasar por otras computadoras.</p></article>
+    <article class="card"><figure class="slot" data-n="servidor"><img data-name="servidor" alt="Servidor" width="800" height="600"></figure><h3>Servidor</h3><p>Guarda y comparte archivos y servicios para todos. Recibe las peticiones que le reenvía el switch.</p></article>
+    <article class="card"><figure class="slot" data-n="impresorabus"><img data-name="impresorabus" alt="Impresora" width="800" height="600"></figure><h3>Impresora</h3><p>Atiende los trabajos de impresión que mandan las PC a través del switch.</p></article>
+  </div>
+</div></section>
+
+<section id="est-como"><div class="w">
+  <h2>¿Cómo funciona?</h2>
+  <ol class="steps">
+    <li><b>Envía</b>Un equipo manda un mensaje por su cable hacia el switch.</li>
+    <li><b>Llega al switch</b>Entra por el puerto de ese equipo.</li>
+    <li><b>Revisa</b>El switch lee la dirección del destino.</li>
+    <li><b>Reenvía</b>Lo manda solo por el puerto del destino.</li>
+    <li><b>Recibe</b>Solo el destino lo recibe. Los LEDs encendidos indican conexión activa.</li>
+  </ol>
+  <div class="card" style="margin-top:1rem"><h3>Cada equipo tiene su propio camino</h3><p>Como cada equipo usa un cable independiente, varios pueden enviar al mismo tiempo sin chocar. Además, si un cable o un equipo falla, solo se pierde esa conexión.</p></div>
+</div></section>
+
+<section id="est-componentes" class="alt-bg"><div class="w">
+  <h2>Componentes y su función</h2>
+  <div class="comp">
+    <div class="card"><small>Centro</small><h3>Switch central</h3><p>Conecta todos los nodos de forma independiente y envía cada mensaje solo a su destino.</p></div>
+    <div class="card"><small>Switch</small><h3>Puertos con LED</h3><p>Cada equipo se conecta a un puerto. El LED encendido indica que la conexión está activa.</p></div>
+    <div class="card"><small>Cable</small><h3>Cables de red (UTP)</h3><p>Un cable por equipo, desde el equipo hasta el switch.</p></div>
+    <div class="card"><small>Conexión</small><h3>Conectores RJ-45</h3><p>Van en los extremos de cada cable y lo conectan al puerto y a la tarjeta de red.</p></div>
+    <div class="card"><small>En cada equipo</small><h3>Tarjeta de red (NIC)</h3><p>Convierte los datos en señales y reconoce los mensajes dirigidos a su equipo.</p></div>
+    <div class="card"><small>Equipos</small><h3>Laptops, servidor e impresora</h3><p>Son los nodos de la red: piden, comparten y usan los recursos.</p></div>
+  </div>
+</div></section>
+
+<section id="est-ventajas"><div class="w">
+  <h2>Ventajas y desventajas</h2>
+  <div class="grid">
+    <div class="card pro"><h3>Ventajas</h3><ul class="pc"><li>Si un nodo o un cable falla, los demás siguen funcionando.</li><li>Es fácil encontrar la falla: el LED apagado muestra cuál conexión cayó.</li><li>No hay colisiones: cada equipo tiene su propio cable.</li><li>Agregar un equipo es solo conectarlo a un puerto libre.</li><li>El switch envía los datos solo al destino, lo que da más privacidad.</li></ul></div>
+    <div class="card con"><h3>Desventajas</h3><ul class="pc"><li>Si el switch falla, toda la red se cae.</li><li>Usa más cable que un bus.</li><li>Es más cara porque necesita un switch.</li><li>El número de equipos depende de los puertos del switch.</li></ul></div>
+  </div>
+</div></section>
+
+<section id="est-falla" class="alt-bg"><div class="w">
+  <h2>Así se ve con una falla</h2>
+  <p>Provoca fallas y mira qué se afecta. Toca un equipo para apagarlo, una ✂ para cortar su cable o el switch para apagarlo. Después envía un paquete.</p>
+  <div class="sim">
+    <div id="estNet" class="ok" style="font-weight:700;margin-bottom:.4rem" role="status">Estado de la red: en línea</div>
+    <div class="tablew"><svg id="estSvg" viewBox="0 0 700 400" style="min-width:560px;width:100%;font-family:Figtree,sans-serif" role="img" aria-label="Diagrama en estrella con un switch central y cinco equipos"></svg></div>
+    <div class="row">
+      <div><label for="estFrom">Origen</label><select id="estFrom"></select></div>
+      <div><label for="estTo">Destino</label><select id="estTo"></select></div>
+      <button class="b primary" id="estSend">Enviar paquete</button>
+      <button class="b" id="estDual">Dos envíos a la vez</button>
+    </div>
+    <div class="row">
+      <button class="b" id="estSw" aria-pressed="false"></button>
+      <button class="b" id="estRand">Cortar un cable al azar</button>
+      <button class="b" id="estAll">Probar todos contra todos</button>
+      <button class="b" id="estReset">Reparar todo</button>
+    </div>
+    <div class="big" id="estRes" style="font-size:1.6rem;margin-top:1rem">Listo para probar</div>
+    <div class="log" id="estLog" role="status" aria-live="polite"></div>
+    <div class="tablew" id="estTbl" style="margin-top:1rem"></div>
+  </div>
+  <h2 style="margin-top:3rem">Cómo evitar que una falla tire la red</h2>
+  <div class="grid">
+    <div class="card"><h3>Switch de respaldo</h3><p>Un segundo switch conectado evita que la red dependa de un solo equipo central.</p></div>
+    <div class="card"><h3>Energía de respaldo</h3><p>Un no-break mantiene el switch encendido si se va la luz.</p></div>
+    <div class="card"><h3>Revisar los LEDs</h3><p>Un LED apagado avisa rápido cuál cable o equipo tiene el problema.</p></div>
+    <div class="card"><h3>Cables de calidad y etiquetados</h3><p>Reducen cortes y ayudan a encontrar cada conexión.</p></div>
+  </div>
+</div></section>
+
+<section id="est-conclusion"><div class="w">
+  <h2>Conclusión: la estrella</h2>
+  <p>En la topología de estrella cada equipo se conecta con su propio cable a un switch central. Si un nodo o un cable falla, los demás siguen funcionando, y es fácil ver cuál falló con los LEDs. Su punto débil es el switch: si se cae, se cae toda la red. Por eso es la topología más usada hoy en casas, escuelas y oficinas.</p>
+</div></section>
+</div>
+
+<footer>Proyecto: captación pluvial y topología de estrella · Cada gota cuenta 💧</footer>
+<script src="js/agua.js"></script>
+<script src="js/estrella.js"></script>
+<script src="js/imagenes.js"></script>
+</body>
+</html>
